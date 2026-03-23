@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0bx;
+    box-sizing: border-box;
+}
+body{
+    padding: 15px;
+}
+
+nav{
+    background: black;
+    height: 120px;
+    justify-content: space-around;
+    display: flex;
+    align-items: center;
+}
+
+nav h1{
+    color: white;
+    align-items: center;
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+
+nav ul li a{
+    font-size: 20px;
+    list-style: none;
+padding: 20px;
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: 200;
+
+}
+
+
+nav ul li a:nth-child(1):hover{
+      
+    color: red;
+    transition: .8s;
+}
+
+nav ul li a:nth-child(2):hover{
+    transition: .8s;
+    color: blue;
+
+}
+
+nav ul li a:nth-child(3):hover{
+    color: green;
+    transition: .8s;
+}
+
+nav ul li a:nth-child(4):hover{
+    color: aqua;
+    transition: .8s;
+}
+
+button{
+    width: 90px;
+    height: 40px;
+    text-align: center;
+    border-radius: 8px;
+    background-color: blue;
+    border: none;
+    
+}
